@@ -1,6 +1,7 @@
 <!-- Generated from website/src/docs; edit the source files. -->
 
 - [Getting started](Home)
+- [Is SwiftDispatch right for your project?](evaluating)
 - [Migrating from MediatR](migration)
 - [Notifications](notifications)
 - [Pipeline behaviors](pipeline-behaviors)
