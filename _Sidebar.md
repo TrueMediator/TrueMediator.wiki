@@ -2,6 +2,7 @@
 
 - [Getting started](Home)
 - [Is SwiftDispatch right for your project?](evaluating)
+- [FluentValidation integration](fluentvalidation)
 - [Migrating from MediatR](migration)
 - [Notifications](notifications)
 - [Pipeline behaviors](pipeline-behaviors)
