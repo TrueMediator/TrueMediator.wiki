@@ -2,7 +2,7 @@
 
 - [Getting started](Home)
 - [Entity Framework Core transactions](entity-framework-core)
-- [Is SwiftDispatch right for your project?](evaluating)
+- [Is TrueMediator right for your project?](evaluating)
 - [FluentValidation integration](fluentvalidation)
 - [Migrating from MediatR](migration)
 - [Notifications](notifications)
