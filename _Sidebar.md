@@ -4,7 +4,6 @@
 - [Entity Framework Core transactions](entity-framework-core)
 - [Is TrueMediator right for your project?](evaluating)
 - [FluentValidation integration](fluentvalidation)
-- [Migrating from MediatR](migration)
 - [Notifications](notifications)
 - [Pipeline behaviors](pipeline-behaviors)
 - [Streaming requests](streaming)

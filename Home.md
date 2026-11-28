@@ -189,5 +189,4 @@ Console.WriteLine(greeting);
 
 - Learn about [pipeline behaviors](pipeline-behaviors).
 - Publish [notifications](notifications) to multiple handlers.
-- Review [migration from MediatR](migration).
 - Explore the [complete sample](https://github.com/TrueMediator/TrueMediator/tree/master/samples/TrueMediator.Sample.CleanArchitecture).
